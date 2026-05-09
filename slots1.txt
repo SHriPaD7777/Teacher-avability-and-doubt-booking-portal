@@ -1,0 +1,3 @@
+TEACHER1 SCHEDULE:
+         1ST SLOT:  10:00 AM - 11:30 AM
+         2ST SLOT:  04:00 PM - 06:00 PM
